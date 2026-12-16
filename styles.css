@@ -393,3 +393,32 @@ p+p{margin-top:14px}
 .msg p{margin-top:8px;overflow-wrap:anywhere;font-size:.95rem}
 .form .btn.btn--form{margin:0 auto;width:210px;height:46px}
 .cbo-nome{font-weight:600;letter-spacing:.04em}
+
+/* ajustes desktop: logo centralizada no texto e foto mais perto da escrita */
+@media(min-width:901px){
+.hero__logo{display:block;margin-left:auto;margin-right:auto}
+#identificacao .split{column-gap:clamp(32px,3.4vw,52px)}
+#identificacao .frame{justify-self:end}
+}
+
+/* desktop: tudo do hero centralizado no próprio bloco; Identificação mais compacta e equilibrada */
+@media(min-width:901px){
+.hero__text{text-align:center}
+.hero__text .eyebrow{justify-content:center}
+.hero__text .lead{margin-left:auto;margin-right:auto}
+.hero__text .assina{text-align:center}
+#identificacao .split{grid-template-columns:minmax(0,460px) minmax(0,560px);justify-content:center;column-gap:clamp(40px,4vw,64px);align-items:center}
+#identificacao .frame{justify-self:end;position:relative;top:auto;width:100%}
+}
+@media(min-width:901px){
+#identificacao .split{grid-template-columns:minmax(0,540px) minmax(0,520px);column-gap:clamp(36px,3.6vw,52px);align-items:start}
+#identificacao .frame{justify-self:end}
+}
+/* Identificação desktop: foto fixa enquanto o texto sobe ao lado */
+@media(min-width:901px){
+#identificacao .split{align-items:start}
+#identificacao .frame{position:sticky;top:96px;align-self:start;justify-self:end;width:min(100%,calc((100vh - 130px)*.6667))}
+}
+
+/* mobile/tablet: logo centralizada no topo, um pouco mais abaixo */
+@media(max-width:600px){.hero__mark{left:50%;transform:translateX(-50%);top:20px}.hero__photo{padding-top:124px}}
