@@ -422,3 +422,17 @@ p+p{margin-top:14px}
 
 /* mobile/tablet: logo centralizada no topo, um pouco mais abaixo */
 @media(max-width:600px){.hero__mark{left:50%;transform:translateX(-50%);top:20px}.hero__photo{padding-top:124px}}
+
+/* Atendimentos desktop: foto do livro fixa enquanto os cards sobem */
+@media(min-width:901px){
+.split--rev{align-items:start;grid-template-columns:minmax(0,520px) minmax(0,540px);justify-content:center;column-gap:clamp(36px,3.6vw,52px)}
+.split--rev .frame{position:sticky;top:96px;align-self:start;justify-self:start;width:min(100%,calc((100vh - 130px)*.76))}
+}
+
+/* tags do Sobre centralizadas; final desktop com texto e botão centralizados */
+#sobre .tags{justify-content:center}
+@media(min-width:901px){
+.final .final__in{text-align:center}
+.final__txt .lead{margin-left:auto;margin-right:auto}
+.final__txt .rv:has(.btn){display:flex;justify-content:center}
+}
